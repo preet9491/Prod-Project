@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecureLife Insurance</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #26364a;
+        }
+
+        header {
+            background: #12345a;
+            color: white;
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #12345a, #1976a5);
+            color: white;
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        .container {
+            padding: 45px 8%;
+            text-align: center;
+        }
+
+        .plans {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            width: 260px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000015;
+        }
+
+        .card h3 {
+            color: #176b9b;
+        }
+
+        .quote-form {
+            max-width: 450px;
+            margin: 30px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px #00000015;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 13px;
+            background: #176b9b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #12345a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>SecureLife Insurance</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#plans">Our Plans</a>
+        <a href="#quote">Get Quote</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Protect What Matters Most</h1>
+    <p>Simple insurance solutions for a secure tomorrow.</p>
+    <a href="#quote">
+        <button style="width:auto;">Explore Insurance</button>
+    </a>
+</section>
+
+<section class="container" id="plans">
+    <h2>Our Insurance Plans</h2>
+
+    <div class="plans">
+
+        <div class="card">
+            <h3>Life Insurance</h3>
+            <p>Financial protection for your family's future.</p>
+        </div>
+
+        <div class="card">
+            <h3>Health Insurance</h3>
+            <p>Coverage for medical expenses and hospital care.</p>
+        </div>
+
+        <div class="card">
+            <h3>Vehicle Insurance</h3>
+            <p>Protection for your car and two-wheeler.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="quote">
+    <h2>Request an Insurance Quote</h2>
+
+    <form class="quote-form" action="/get-quote" method="POST">
+
+        <input
+            type="text"
+            name="name"
+            placeholder="Your Full Name"
+            required
+        >
+
+        <input
+            type="email"
+            name="email"
+            placeholder="Your Email Address"
+            required
+        >
+
+        <select name="insurance_type" required>
+            <option value="">Select Insurance Type</option>
+            <option value="Life">Life Insurance</option>
+            <option value="Health">Health Insurance</option>
+            <option value="Vehicle">Vehicle Insurance</option>
+        </select>
+
+        <button type="submit">Submit Request</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 SecureLife Insurance | Demo Website</p>
+    <p>This is a demonstration project, not a real insurance provider.</p>
+</footer>
+
+</body>
+</html>

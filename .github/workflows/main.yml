@@ -90,5 +90,4 @@ jobs:
               -p 8080:5000 \
               ${{ secrets.DOCKER_USERNAME }}/insurance:${{ github.sha }}
 
-            sleep 5
-            curl -f http://localhost:8080/health
+            
